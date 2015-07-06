@@ -6,7 +6,7 @@ Term | Definition
 **Home Position** | A GPS location that the vehicle will return to if connectivity is completely lost.
 **Last-Known-Good Position** | A GPS location that the vehicle has previously traveled to that it will return to if it loses connectivity temporarily.
 
-## Failsafe behavior ##
+## Failsafe Behavior ##
 
 The failsafe service implements the following set of rules:
 
@@ -14,7 +14,7 @@ The failsafe service implements the following set of rules:
 2. If the IP address is not reachable, head to the `Last-Known-Good Position`.  This is the last commanded waypoint before connectivity was lost. It will indicate this by playing ringtones on the phone.
 3. If at the `Last-Known-Good Position`, the vehicle still does not have connectivity, it will head back to the `Home Position`. It will indicate this by playing ringtones on the phone.
 
-##  Setting up the Failsafe Behavior ##
+##  Setting up the Failsafe Service ##
 The `Failsafe IP Address` and `Home Position` must be set for the failsafe behavior to take effect:
 
 * The `Failsafe IP address` should be an address that the boat would always be connected to under normal circumstances.  Some examples are the IP address of the WiFi router connected to the vehicle, or the IP address of the laptop or tablet used to control the vehicle.
